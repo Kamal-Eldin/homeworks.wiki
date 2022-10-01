@@ -1,7 +1,7 @@
 ```
 Author: Kamal-Eldin
-Branch: example_fix
-Commit: 39d30fccf45f555345c1a26ce7cf92722578f229
+Branch: fortune_teller
+Commit: 849142f27f929e658d4bbc1bd000f9aeeb0c90a9
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
