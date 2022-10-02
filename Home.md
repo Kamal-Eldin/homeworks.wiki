@@ -1,7 +1,7 @@
 ```
 Author: Kamal-Eldin
-Branch: fortune_teller
-Commit: 849142f27f929e658d4bbc1bd000f9aeeb0c90a9
+Branch: guessing_game
+Commit: f86d646f9e076646116d474a42084d50bfeac0e4
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
